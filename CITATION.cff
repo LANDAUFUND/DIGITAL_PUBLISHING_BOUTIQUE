@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: DIGITAL PUBLISHING BOUTIQUE"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/DIGITAL_PUBLISHING_BOUTIQUE"
+url: "https://github.com/landau-fund/DIGITAL_PUBLISHING_BOUTIQUE"
+abstract: "Цифровой издательский бутик как инфраструктура сохранения знаний и цивилизационной памяти."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: DIGITAL PUBLISHING BOUTIQUE"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/DIGITAL_PUBLISHING_BOUTIQUE"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
